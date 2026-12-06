@@ -1,0 +1,767 @@
+{
+  "environment_uuid": "ba9919c5-23f0-4dd1-b6fd-14e1a25dac38",
+  "generated_at": "2026-12-06T19:13:19.745920+00:00",
+  "policies": [
+    {
+      "adapter": "onnx_joint_policy",
+      "artifact_backed": true,
+      "artifact_manifest": {
+        "artifact_prefix": "unitree-g1-23dof-velocity-flat/v0",
+        "cdn_prefix": "https://static.cyberwave.com/ml_models/unitree-g1-23dof-velocity-flat/v0",
+        "format": "onnx",
+        "required_files": [
+          {
+            "download_url": "https://static.cyberwave.com/ml_models/unitree-g1-23dof-velocity-flat/v0/policy.onnx",
+            "path": "policy.onnx",
+            "sha256": "b65c2d6202abe20d1b898a15cb1dff25d5e4e2b0c71d45ff6dfb8e559094e868"
+          }
+        ],
+        "version": "policy_artifact_manifest.v1"
+      },
+      "artifact_readiness": "candidate_unvetted",
+      "artifact_status": "candidate_unvetted",
+      "asset_registry_id": "unitree/unitree-g1",
+      "asset_uuid": "ab7e7dab-a231-4347-af44-fdc0e590e656",
+      "controller_policy_catalog_key": "controller:g1-humanoid-velocity-policy:v1",
+      "controller_policy_slug": null,
+      "controller_policy_uuid": "350ed636-9094-4d47-84e7-b7282ab7550c",
+      "controller_ref": {
+        "kind": "catalog_seed_id",
+        "value": "controller:g1-humanoid-velocity-policy:v1"
+      },
+      "enabled": true,
+      "execution_adapter": "locomotion_velocity",
+      "execution_contract": "locomotion.velocity_command.v1",
+      "execution_quality": "joint_locomotion_policy",
+      "joint_output_expected": true,
+      "missing_requirements": [],
+      "mlmodel_catalog_key": "mlmodel:unitree-g1-humanoid-velocity:v1",
+      "mlmodel_slug": "unitree/models/unitree-g1-humanoid-velocity",
+      "mlmodel_uuid": "e436bc4e-9e85-4941-a12c-c910cfd4c247",
+      "output_contract": "locomotion.joint_target.v1",
+      "policy_adapter": "onnx_joint_policy",
+      "policy_config": {
+        "action_scale": [
+          0.548,
+          0.351,
+          0.548,
+          0.351,
+          0.439,
+          0.439,
+          0.548,
+          0.351,
+          0.548,
+          0.351,
+          0.439,
+          0.439,
+          0.548,
+          0.439,
+          0.439,
+          0.439,
+          0.439,
+          0.439,
+          0.439,
+          0.439,
+          0.439,
+          0.439,
+          0.439
+        ],
+        "armature": [
+          0.010178,
+          0.025102,
+          0.010178,
+          0.025102,
+          0.007219,
+          0.007219,
+          0.010178,
+          0.025102,
+          0.010178,
+          0.025102,
+          0.007219,
+          0.007219,
+          0.010178,
+          0.00361,
+          0.00361,
+          0.00361,
+          0.00361,
+          0.00361,
+          0.00361,
+          0.00361,
+          0.00361,
+          0.00361,
+          0.00361
+        ],
+        "artifact_prefix": "unitree-g1-23dof-velocity-flat/v0",
+        "command_ranges": {
+          "ang_vel_z": [
+            -1.0,
+            1.0
+          ],
+          "lin_vel_x": [
+            -1.0,
+            2.0
+          ],
+          "lin_vel_y": [
+            -1.0,
+            1.0
+          ]
+        },
+        "damping": [
+          2.558,
+          6.309,
+          2.558,
+          6.309,
+          1.814,
+          1.814,
+          2.558,
+          6.309,
+          2.558,
+          6.309,
+          1.814,
+          1.814,
+          2.558,
+          0.907,
+          0.907,
+          0.907,
+          0.907,
+          0.907,
+          0.907,
+          0.907,
+          0.907,
+          0.907,
+          0.907
+        ],
+        "default_joint_pos": [
+          -0.1,
+          0.0,
+          0.0,
+          0.3,
+          -0.2,
+          0.0,
+          -0.1,
+          0.0,
+          0.0,
+          0.3,
+          -0.2,
+          0.0,
+          0.0,
+          0.35,
+          0.18,
+          0.0,
+          0.87,
+          0.0,
+          0.35,
+          -0.18,
+          0.0,
+          0.87,
+          0.0
+        ],
+        "download_url": "https://static.cyberwave.com/ml_models/unitree-g1-23dof-velocity-flat/v0/policy.onnx",
+        "effort_limit": [
+          88.0,
+          139.0,
+          88.0,
+          139.0,
+          50.0,
+          50.0,
+          88.0,
+          139.0,
+          88.0,
+          139.0,
+          50.0,
+          50.0,
+          88.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0
+        ],
+        "gravity_compensation": false,
+        "input_name": "obs",
+        "joint_order": [
+          "left_hip_pitch_joint",
+          "left_hip_roll_joint",
+          "left_hip_yaw_joint",
+          "left_knee_joint",
+          "left_ankle_pitch_joint",
+          "left_ankle_roll_joint",
+          "right_hip_pitch_joint",
+          "right_hip_roll_joint",
+          "right_hip_yaw_joint",
+          "right_knee_joint",
+          "right_ankle_pitch_joint",
+          "right_ankle_roll_joint",
+          "waist_yaw_joint",
+          "left_shoulder_pitch_joint",
+          "left_shoulder_roll_joint",
+          "left_shoulder_yaw_joint",
+          "left_elbow_joint",
+          "left_wrist_roll_joint",
+          "right_shoulder_pitch_joint",
+          "right_shoulder_roll_joint",
+          "right_shoulder_yaw_joint",
+          "right_elbow_joint",
+          "right_wrist_roll_joint"
+        ],
+        "model_path": "unitree-g1-23dof-velocity-flat/v0/policy.onnx",
+        "observation_terms": [
+          "base_ang_vel",
+          "projected_gravity",
+          "velocity_commands",
+          "phase",
+          "joint_pos",
+          "joint_vel",
+          "actions"
+        ],
+        "output_name": "actions",
+        "parameter_source": "onnx_metadata",
+        "phase_period": 0.6,
+        "runner": "onnx_joint_policy",
+        "runtime": "onnxruntime",
+        "step_dt": 0.02,
+        "stiffness": [
+          40.179,
+          99.098,
+          40.179,
+          99.098,
+          28.501,
+          28.501,
+          40.179,
+          99.098,
+          40.179,
+          99.098,
+          28.501,
+          28.501,
+          40.179,
+          14.251,
+          14.251,
+          14.251,
+          14.251,
+          14.251,
+          14.251,
+          14.251,
+          14.251,
+          14.251,
+          14.251
+        ]
+      },
+      "policy_output_contract": "locomotion.joint_target.v1",
+      "policy_ref": {
+        "kind": "catalog_seed_id",
+        "value": "controller:g1-humanoid-velocity-policy:v1"
+      },
+      "readiness": "ready",
+      "reason": null,
+      "requires_policy_file": true,
+      "runtime_kind": "simulation",
+      "simulation_backend": "mujoco",
+      "twin_name": "Unitree G1",
+      "twin_uuid": "81f1baa4-19c1-43b3-ad7b-1d8f99d2e435",
+      "warnings": []
+    },
+    {
+      "adapter": null,
+      "artifact_backed": false,
+      "artifact_manifest": null,
+      "artifact_readiness": "not_required",
+      "artifact_status": null,
+      "asset_registry_id": "franka_robotics/fr3",
+      "asset_uuid": "56b6a02b-f024-405e-b133-d95836c98b20",
+      "controller_policy_catalog_key": null,
+      "controller_policy_slug": null,
+      "controller_policy_uuid": null,
+      "controller_ref": null,
+      "enabled": false,
+      "execution_contract": null,
+      "execution_quality": "runtime_adapter",
+      "joint_output_expected": false,
+      "missing_requirements": [
+        "controller_policy",
+        "runtime_target"
+      ],
+      "mlmodel_catalog_key": null,
+      "mlmodel_slug": null,
+      "mlmodel_uuid": null,
+      "output_contract": null,
+      "policy_adapter": null,
+      "policy_config": null,
+      "policy_output_contract": null,
+      "policy_ref": null,
+      "readiness": "needs_setup",
+      "reason": null,
+      "requires_policy_file": false,
+      "runtime_kind": "simulation",
+      "simulation_backend": "mujoco",
+      "twin_name": "Franka Research 3 (FR3)",
+      "twin_uuid": "ddc21ebc-0787-49ed-b4b6-ed59940e181a",
+      "warnings": [
+        "missing_default_controller"
+      ]
+    },
+    {
+      "adapter": "onnx_joint_policy",
+      "artifact_backed": true,
+      "artifact_manifest": {
+        "artifact_prefix": "boston-dynamics-spot-velocity-flat/v1",
+        "cdn_prefix": "https://static.cyberwave.com/ml_models/boston-dynamics-spot-velocity-flat/v1",
+        "format": "onnx_external_data",
+        "optional_files": [
+          {
+            "download_url": "https://static.cyberwave.com/ml_models/boston-dynamics-spot-velocity-flat/v1/LICENSE",
+            "local_source_path": "cyberwave-rl/policy_artifacts/boston-dynamics-spot-velocity-flat/v1/LICENSE",
+            "path": "LICENSE",
+            "sha256": "07b3a3f1e1f087876600d436017f59ba6ea94cbed0fe9ce9d23a4daee5f1b4f2",
+            "size_bytes": 1068
+          }
+        ],
+        "readiness": "simulation_validated",
+        "required_files": [
+          {
+            "download_url": "https://static.cyberwave.com/ml_models/boston-dynamics-spot-velocity-flat/v1/policy.onnx",
+            "local_source_path": "cyberwave-rl/policy_artifacts/boston-dynamics-spot-velocity-flat/v1/policy.onnx",
+            "path": "policy.onnx",
+            "sha256": "421ea0d77561a866d8ee47039fce4ed003e4afc45aeb398eb2ac0d484fdf225a",
+            "size_bytes": 1401
+          },
+          {
+            "download_url": "https://static.cyberwave.com/ml_models/boston-dynamics-spot-velocity-flat/v1/policy.onnx.data",
+            "local_source_path": "cyberwave-rl/policy_artifacts/boston-dynamics-spot-velocity-flat/v1/policy.onnx.data",
+            "path": "policy.onnx.data",
+            "sha256": "0717b048f06ed8167b1a3adb41ec0e9354737dd48c76df723b1d57a781620e4e",
+            "size_bytes": 763440
+          },
+          {
+            "download_url": "https://static.cyberwave.com/ml_models/boston-dynamics-spot-velocity-flat/v1/params/deploy.yaml",
+            "local_source_path": "cyberwave-rl/policy_artifacts/boston-dynamics-spot-velocity-flat/v1/params/deploy.yaml",
+            "path": "params/deploy.yaml",
+            "sha256": "ae4908b41fe9f1056a9b2e912a3d853b35057db81c4e91db370655db84f9f9b0",
+            "size_bytes": 3238
+          }
+        ],
+        "source": "huggingface:lorinachey/boston-dynamics-spot-legged-locomotion-policy@3722611c72628d07076210cc0afb43eeda43c2df",
+        "version": "policy_artifact_manifest.v1"
+      },
+      "artifact_readiness": "simulation_validated",
+      "artifact_status": "simulation_validated",
+      "asset_registry_id": "boston-dynamics/spot",
+      "asset_uuid": "c8bd2baf-fcf4-4517-9844-cfb9c595e68e",
+      "controller_policy_catalog_key": "controller:spot-mujoco-velocity-policy:v1",
+      "controller_policy_slug": "templates/controllers/spot-mujoco-velocity-policy",
+      "controller_policy_uuid": "c98a879e-5a59-49c9-b06e-8a81a05b0904",
+      "controller_ref": {
+        "kind": "catalog_seed_id",
+        "value": "controller:spot-mujoco-velocity-policy:v1"
+      },
+      "enabled": true,
+      "execution_adapter": "locomotion_velocity",
+      "execution_contract": "locomotion.velocity_command.v1",
+      "execution_quality": "joint_locomotion_policy",
+      "joint_output_expected": true,
+      "missing_requirements": [],
+      "mlmodel_catalog_key": "mlmodel:boston-dynamics-spot-velocity-flat:v1",
+      "mlmodel_slug": "huggingface/models/boston-dynamics-spot-velocity-flat",
+      "mlmodel_uuid": "c06542fb-362a-44b2-9776-07e82d89ccaa",
+      "output_contract": "locomotion.joint_target.v1",
+      "policy_adapter": "onnx_joint_policy",
+      "policy_config": {
+        "action_scale": [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        "artifact_prefix": "boston-dynamics-spot-velocity-flat/v1",
+        "command_ranges": {
+          "ang_vel_z": [
+            -0.5,
+            0.5
+          ],
+          "lin_vel_x": [
+            -0.4,
+            0.5
+          ],
+          "lin_vel_y": [
+            -0.35,
+            0.35
+          ]
+        },
+        "damping": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0
+        ],
+        "default_joint_pos": [
+          0.1,
+          -0.1,
+          0.1,
+          -0.1,
+          0.9,
+          0.9,
+          1.1,
+          1.1,
+          -1.5,
+          -1.5,
+          -1.5,
+          -1.5
+        ],
+        "deploy_config_download_url": "https://static.cyberwave.com/ml_models/boston-dynamics-spot-velocity-flat/v1/params/deploy.yaml",
+        "deploy_config_path": "boston-dynamics-spot-velocity-flat/v1/params/deploy.yaml",
+        "download_url": "https://static.cyberwave.com/ml_models/boston-dynamics-spot-velocity-flat/v1/policy.onnx",
+        "effort_limit": [
+          45.0,
+          45.0,
+          45.0,
+          45.0,
+          45.0,
+          45.0,
+          45.0,
+          45.0,
+          115.0,
+          115.0,
+          115.0,
+          115.0
+        ],
+        "gravity_compensation": false,
+        "input_name": "obs",
+        "joint_order": [
+          "front_left_hip_x",
+          "front_right_hip_x",
+          "rear_left_hip_x",
+          "rear_right_hip_x",
+          "front_left_hip_y",
+          "front_right_hip_y",
+          "rear_left_hip_y",
+          "rear_right_hip_y",
+          "front_left_knee",
+          "front_right_knee",
+          "rear_left_knee",
+          "rear_right_knee"
+        ],
+        "model_path": "boston-dynamics-spot-velocity-flat/v1/policy.onnx",
+        "observation_terms": [
+          "base_lin_vel",
+          "base_ang_vel",
+          "projected_gravity",
+          "velocity_commands",
+          "joint_pos",
+          "joint_vel",
+          "actions"
+        ],
+        "output_name": "actions",
+        "parameter_source": "pinned_deploy_config",
+        "runner": "onnx_joint_policy",
+        "runtime": "onnxruntime",
+        "stiffness": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          160.0,
+          160.0,
+          160.0,
+          160.0
+        ]
+      },
+      "policy_output_contract": "locomotion.joint_target.v1",
+      "policy_ref": {
+        "kind": "catalog_seed_id",
+        "value": "controller:spot-mujoco-velocity-policy:v1"
+      },
+      "readiness": "ready",
+      "reason": null,
+      "requires_policy_file": true,
+      "runtime_kind": "simulation",
+      "simulation_backend": "mujoco",
+      "twin_name": "Boston Dynamics Spot ",
+      "twin_uuid": "87d483bc-cc39-42ad-862b-d6cc62afbe16",
+      "warnings": []
+    }
+  ],
+  "procedural_primitives": [
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__facility_floor__0",
+      "dynamic": false,
+      "external_id": "facility-floor",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": -12.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__facility_shell__0",
+      "dynamic": false,
+      "external_id": "facility-shell",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__west_partition_south__0",
+      "dynamic": false,
+      "external_id": "west-partition-south",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__west_partition_middle__0",
+      "dynamic": false,
+      "external_id": "west-partition-middle",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__west_partition_north__0",
+      "dynamic": false,
+      "external_id": "west-partition-north",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__east_partition_south__0",
+      "dynamic": false,
+      "external_id": "east-partition-south",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__east_partition_middle__0",
+      "dynamic": false,
+      "external_id": "east-partition-middle",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__east_partition_north__0",
+      "dynamic": false,
+      "external_id": "east-partition-north",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__west_room_divider__0",
+      "dynamic": false,
+      "external_id": "west-room-divider",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__east_room_divider__0",
+      "dynamic": false,
+      "external_id": "east-room-divider",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.39
+      },
+      "body_name": "procedural__sorting_table__0",
+      "dynamic": false,
+      "external_id": "sorting-table",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__cube_red__0",
+      "dynamic": true,
+      "external_id": "cube-red",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__cube_orange__0",
+      "dynamic": true,
+      "external_id": "cube-orange",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__cube_yellow__0",
+      "dynamic": true,
+      "external_id": "cube-yellow",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__cube_green__0",
+      "dynamic": true,
+      "external_id": "cube-green",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__cube_blue__0",
+      "dynamic": true,
+      "external_id": "cube-blue",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__cube_indigo__0",
+      "dynamic": true,
+      "external_id": "cube-indigo",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__cube_violet__0",
+      "dynamic": true,
+      "external_id": "cube-violet",
+      "fixed_base": false
+    },
+    {
+      "anchor_offset": {
+        "x": 1.050000625,
+        "y": -2.2237e-05,
+        "z": 0.249573244
+      },
+      "body_name": "procedural__2282de08_59fb_44d1_8925_ab8a7585695b__0",
+      "dynamic": false,
+      "external_id": "2282de08-59fb-44d1-8925-ab8a7585695b",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.9,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__0",
+      "dynamic": false,
+      "external_id": "98107fb5-50c8-4ca7-a41f-4e42abdaed57",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__6e0c8cdd_470a_45ee_9c26_0411008fe8f1__0",
+      "dynamic": false,
+      "external_id": "6e0c8cdd-470a-45ee-9c26-0411008fe8f1",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.9,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__0",
+      "dynamic": false,
+      "external_id": "083b2037-e1b7-4e83-abed-4e9d8b3b8b95",
+      "fixed_base": true
+    },
+    {
+      "anchor_offset": {
+        "x": 0.9,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "body_name": "procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__0",
+      "dynamic": false,
+      "external_id": "63e44c43-f022-4d70-9ef4-e7ce9d6e9470",
+      "fixed_base": true
+    }
+  ],
+  "runtime_kind": "simulation",
+  "sha256": "bad3b74251f817928fd4f25a080a1a3fb07c50e536d43eee0baf3ad0e2179586",
+  "simulation_backend": "mujoco",
+  "twin_root_anchors": {},
+  "version": "simulation_policy_manifest.v1"
+}

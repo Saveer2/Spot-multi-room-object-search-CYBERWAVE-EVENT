@@ -1,0 +1,833 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="env_ba9919c5-23f0-4dd1-b6fd-14e1a25dac38">
+  <compiler angle="radian" autolimits="true" assetdir="assets" />
+  <option integrator="implicitfast" noslip_iterations="10" />
+  <default>
+    <default class="robot">
+      <default class="motor">
+        <joint />
+        <motor gear="1" />
+      </default>
+      <default class="visual">
+        <geom contype="0" conaffinity="0" group="2" density="0" />
+      </default>
+      <default class="collision">
+        <geom condim="3" contype="1" conaffinity="1" priority="1" group="3" solref="0.02 1" solimp="0.7 0.9 0.02" friction="0.6 0.005 0.005" />
+      </default>
+    </default>
+  </default>
+  <asset>
+    <material name="81f1baa419c143b3ad7b1d8f99d2e435__dark" rgba="0.2 0.2 0.2 1.0" />
+    <material name="81f1baa419c143b3ad7b1d8f99d2e435__white" rgba="0.7 0.7 0.7 1.0" />
+    <material name="procedural__facility_floor__0_material" rgba="0.796078431372549 0.8352941176470589 0.8823529411764706 1.0" />
+    <material name="procedural__facility_shell__0_material" rgba="0.8588235294117647 0.8941176470588236 0.9294117647058824 1.0" />
+    <material name="procedural__facility_shell__1_material" rgba="0.8588235294117647 0.8941176470588236 0.9294117647058824 1.0" />
+    <material name="procedural__facility_shell__2_material" rgba="0.8588235294117647 0.8941176470588236 0.9294117647058824 1.0" />
+    <material name="procedural__facility_shell__3_material" rgba="0.8588235294117647 0.8941176470588236 0.9294117647058824 1.0" />
+    <material name="procedural__facility_shell__4_material" rgba="0.8588235294117647 0.8941176470588236 0.9294117647058824 1.0" />
+    <material name="procedural__facility_shell__5_material" rgba="0.8588235294117647 0.8941176470588236 0.9294117647058824 1.0" />
+    <material name="procedural__west_partition_south__0_material" rgba="0.5803921568627451 0.6392156862745098 0.7215686274509804 1.0" />
+    <material name="procedural__west_partition_middle__0_material" rgba="0.5803921568627451 0.6392156862745098 0.7215686274509804 1.0" />
+    <material name="procedural__west_partition_north__0_material" rgba="0.5803921568627451 0.6392156862745098 0.7215686274509804 1.0" />
+    <material name="procedural__east_partition_south__0_material" rgba="0.5803921568627451 0.6392156862745098 0.7215686274509804 1.0" />
+    <material name="procedural__east_partition_middle__0_material" rgba="0.5803921568627451 0.6392156862745098 0.7215686274509804 1.0" />
+    <material name="procedural__east_partition_north__0_material" rgba="0.5803921568627451 0.6392156862745098 0.7215686274509804 1.0" />
+    <material name="procedural__west_room_divider__0_material" rgba="0.5803921568627451 0.6392156862745098 0.7215686274509804 1.0" />
+    <material name="procedural__east_room_divider__0_material" rgba="0.5803921568627451 0.6392156862745098 0.7215686274509804 1.0" />
+    <material name="procedural__sorting_table__0_material" rgba="0.2784313725490196 0.3333333333333333 0.4117647058823529 1.0" />
+    <material name="procedural__sorting_table__1_material" rgba="0.2784313725490196 0.3333333333333333 0.4117647058823529 1.0" />
+    <material name="procedural__sorting_table__2_material" rgba="0.2784313725490196 0.3333333333333333 0.4117647058823529 1.0" />
+    <material name="procedural__sorting_table__3_material" rgba="0.2784313725490196 0.3333333333333333 0.4117647058823529 1.0" />
+    <material name="procedural__sorting_table__4_material" rgba="0.2784313725490196 0.3333333333333333 0.4117647058823529 1.0" />
+    <material name="procedural__cube_red__0_material" rgba="1.0 0.0 0.0 1.0" />
+    <material name="procedural__cube_orange__0_material" rgba="1.0 0.4980392156862745 0.0 1.0" />
+    <material name="procedural__cube_yellow__0_material" rgba="1.0 1.0 0.0 1.0" />
+    <material name="procedural__cube_green__0_material" rgba="0.0 0.7215686274509804 0.24705882352941178 1.0" />
+    <material name="procedural__cube_blue__0_material" rgba="0.0 0.0 1.0 1.0" />
+    <material name="procedural__cube_indigo__0_material" rgba="0.29411764705882354 0.0 0.5098039215686274 1.0" />
+    <material name="procedural__cube_violet__0_material" rgba="0.5803921568627451 0.0 0.8274509803921568 1.0" />
+    <material name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__0_material" rgba="0.39215686274509803 0.4549019607843137 0.5450980392156862 1.0" />
+    <material name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__1_material" rgba="0.39215686274509803 0.4549019607843137 0.5450980392156862 1.0" />
+    <material name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__2_material" rgba="0.39215686274509803 0.4549019607843137 0.5450980392156862 1.0" />
+    <material name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__3_material" rgba="0.39215686274509803 0.4549019607843137 0.5450980392156862 1.0" />
+    <material name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__4_material" rgba="0.39215686274509803 0.4549019607843137 0.5450980392156862 1.0" />
+    <material name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__5_material" rgba="0.39215686274509803 0.4549019607843137 0.5450980392156862 1.0" />
+    <material name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__6_material" rgba="0.39215686274509803 0.4549019607843137 0.5450980392156862 1.0" />
+    <material name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__0_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__1_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__2_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__3_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__4_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__5_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__6_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__6e0c8cdd_470a_45ee_9c26_0411008fe8f1__0_material" rgba="0.2 0.2549019607843137 0.3333333333333333 1.0" />
+    <material name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__0_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__1_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__2_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__3_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__4_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__5_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__6_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__0_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__1_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__2_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__3_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__4_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__5_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__6_material" rgba="0.6313725490196078 0.3843137254901961 0.027450980392156862 1.0" />
+    <material name="cyberwave_ground_plane_material" rgba="0.3 0.3 0.3 1.0" />
+    <mesh name="pelvis" file="pelvis.STL" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="pelvis_contour_link" file="pelvis_contour_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="left_hip_pitch_link" file="left_hip_pitch_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="left_hip_roll_link" file="left_hip_roll_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="left_hip_yaw_link" file="left_hip_yaw_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="left_knee_link" file="left_knee_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="left_ankle_pitch_link" file="left_ankle_pitch_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="left_ankle_roll_link" file="left_ankle_roll_link.STL" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="right_hip_pitch_link" file="right_hip_pitch_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="right_hip_roll_link" file="right_hip_roll_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="right_hip_yaw_link" file="right_hip_yaw_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="right_knee_link" file="right_knee_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="right_ankle_pitch_link" file="right_ankle_pitch_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="right_ankle_roll_link" file="right_ankle_roll_link.STL" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="torso_link_23dof_rev_1_0" file="torso_link_23dof_rev_1_0.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="logo_link" file="logo_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="head_link" file="head_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="left_shoulder_pitch_link" file="left_shoulder_pitch_link.STL" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="left_shoulder_roll_link" file="left_shoulder_roll_link.STL" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="left_shoulder_yaw_link" file="left_shoulder_yaw_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="left_elbow_link" file="left_elbow_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="left_wrist_roll_rubber_hand" file="left_wrist_roll_rubber_hand.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="right_shoulder_pitch_link" file="right_shoulder_pitch_link.STL" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="right_shoulder_roll_link" file="right_shoulder_roll_link.STL" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="right_shoulder_yaw_link" file="right_shoulder_yaw_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="right_elbow_link" file="right_elbow_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="right_wrist_roll_rubber_hand" file="right_wrist_roll_rubber_hand.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="head_servo_link" file="head_servo_link.STL" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="xl330_link" file="xl330_link.STL" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="d455_link" file="d455_link.STL" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="link0" file="link0_58cca3ed.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="link0_1" file="link0.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="link1" file="link1_69162c39.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="link1_1" file="link1.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="link2" file="link2_cb95af3d.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="link2_1" file="link2.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="link3" file="link3_6e83be5f.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="link3_1" file="link3.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="link4" file="link4_98b98da9.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="link4_1" file="link4.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="link5" file="link5_ec30fd45.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="link5_1" file="link5.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="link6" file="link6_937762b5.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="link6_1" file="link6.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="link7" file="link7_8d25f2b1.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="link7_1" file="link7.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="hand" file="hand_4f298e03.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="hand_1" file="hand.stl" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="finger" file="finger_5822523d.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="body" file="body_762db5c8.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="body_collision" file="body_collision.obj" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="front_left_hip" file="front_left_hip_5ad6b860.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="front_left_upper_leg" file="front_left_upper_leg_bf264b76.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="left_upper_leg_collision" file="left_upper_leg_collision.obj" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="front_left_lower_leg" file="front_left_lower_leg_451daa3f.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="left_lower_leg_collision" file="left_lower_leg_collision.obj" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="front_right_hip" file="front_right_hip_37d55e85.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="front_right_upper_leg" file="front_right_upper_leg_90811a89.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="right_upper_leg_collision" file="right_upper_leg_collision.obj" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="front_right_lower_leg" file="front_right_lower_leg_be4a1178.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="right_lower_leg_collision" file="right_lower_leg_collision.obj" scale="1.0 1.0 1.0" inertia="convex" />
+    <mesh name="rear_left_hip" file="rear_left_hip_942d4dba.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="rear_left_upper_leg" file="rear_left_upper_leg_9e4c4c64.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="rear_left_lower_leg" file="rear_left_lower_leg_2725d4ba.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="rear_right_hip" file="rear_right_hip_d528b6e6.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="rear_right_upper_leg" file="rear_right_upper_leg_1ee51357.obj" scale="1.0 1.0 1.0" inertia="shell" />
+    <mesh name="rear_right_lower_leg" file="rear_right_lower_leg_9f815119.obj" scale="1.0 1.0 1.0" inertia="shell" />
+  <texture name="link0_58cca3ed__tex" type="2d" file="link0_58cca3ed.png" /><material name="link0_58cca3ed__tex_mat" texture="link0_58cca3ed__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="link1_69162c39__tex" type="2d" file="link1_69162c39.png" /><material name="link1_69162c39__tex_mat" texture="link1_69162c39__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="link2_cb95af3d__tex" type="2d" file="link2_cb95af3d.png" /><material name="link2_cb95af3d__tex_mat" texture="link2_cb95af3d__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="link3_6e83be5f__tex" type="2d" file="link3_6e83be5f.png" /><material name="link3_6e83be5f__tex_mat" texture="link3_6e83be5f__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="link4_98b98da9__tex" type="2d" file="link4_98b98da9.png" /><material name="link4_98b98da9__tex_mat" texture="link4_98b98da9__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="link5_ec30fd45__tex" type="2d" file="link5_ec30fd45.png" /><material name="link5_ec30fd45__tex_mat" texture="link5_ec30fd45__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="link6_937762b5__tex" type="2d" file="link6_937762b5.png" /><material name="link6_937762b5__tex_mat" texture="link6_937762b5__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="link7_8d25f2b1__tex" type="2d" file="link7_8d25f2b1.png" /><material name="link7_8d25f2b1__tex_mat" texture="link7_8d25f2b1__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="hand_4f298e03__tex" type="2d" file="hand_4f298e03.png" /><material name="hand_4f298e03__tex_mat" texture="hand_4f298e03__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="finger_5822523d__tex" type="2d" file="finger_5822523d.png" /><material name="finger_5822523d__tex_mat" texture="finger_5822523d__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="body_762db5c8__tex" type="2d" file="body_762db5c8.png" /><material name="body_762db5c8__tex_mat" texture="body_762db5c8__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="front_left_hip_5ad6b860__tex" type="2d" file="front_left_hip_5ad6b860.png" /><material name="front_left_hip_5ad6b860__tex_mat" texture="front_left_hip_5ad6b860__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="front_left_upper_leg_bf264b76__tex" type="2d" file="front_left_upper_leg_bf264b76.png" /><material name="front_left_upper_leg_bf264b76__tex_mat" texture="front_left_upper_leg_bf264b76__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="front_left_lower_leg_451daa3f__tex" type="2d" file="front_left_lower_leg_451daa3f.png" /><material name="front_left_lower_leg_451daa3f__tex_mat" texture="front_left_lower_leg_451daa3f__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="front_right_hip_37d55e85__tex" type="2d" file="front_right_hip_37d55e85.png" /><material name="front_right_hip_37d55e85__tex_mat" texture="front_right_hip_37d55e85__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="front_right_upper_leg_90811a89__tex" type="2d" file="front_right_upper_leg_90811a89.png" /><material name="front_right_upper_leg_90811a89__tex_mat" texture="front_right_upper_leg_90811a89__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="front_right_lower_leg_be4a1178__tex" type="2d" file="front_right_lower_leg_be4a1178.png" /><material name="front_right_lower_leg_be4a1178__tex_mat" texture="front_right_lower_leg_be4a1178__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="rear_left_hip_942d4dba__tex" type="2d" file="rear_left_hip_942d4dba.png" /><material name="rear_left_hip_942d4dba__tex_mat" texture="rear_left_hip_942d4dba__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="rear_left_upper_leg_9e4c4c64__tex" type="2d" file="rear_left_upper_leg_9e4c4c64.png" /><material name="rear_left_upper_leg_9e4c4c64__tex_mat" texture="rear_left_upper_leg_9e4c4c64__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="rear_left_lower_leg_2725d4ba__tex" type="2d" file="rear_left_lower_leg_2725d4ba.png" /><material name="rear_left_lower_leg_2725d4ba__tex_mat" texture="rear_left_lower_leg_2725d4ba__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="rear_right_hip_d528b6e6__tex" type="2d" file="rear_right_hip_d528b6e6.png" /><material name="rear_right_hip_d528b6e6__tex_mat" texture="rear_right_hip_d528b6e6__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="rear_right_upper_leg_1ee51357__tex" type="2d" file="rear_right_upper_leg_1ee51357.png" /><material name="rear_right_upper_leg_1ee51357__tex_mat" texture="rear_right_upper_leg_1ee51357__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /><texture name="rear_right_lower_leg_9f815119__tex" type="2d" file="rear_right_lower_leg_9f815119.png" /><material name="rear_right_lower_leg_9f815119__tex_mat" texture="rear_right_lower_leg_9f815119__tex" texrepeat="1 1" texuniform="false" specular="0.2" shininess="0.3" /></asset>
+  <worldbody>
+    <body name="81f1baa419c143b3ad7b1d8f99d2e435__pelvis" pos="0.5964193407705976 -2.8039740290420325 0.8930908970402552" quat="0.9999979628468434 -0.0020184900701247757 0.0 0.0">
+      <joint name="81f1baa419c143b3ad7b1d8f99d2e435__spawn" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="3.813" pos="0.0 0.0 -0.07605" fullinertia="0.010549 0.0093089 0.0079184 0.0 2.1e-06 0.0" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="pelvis" material="81f1baa419c143b3ad7b1d8f99d2e435__dark" />
+      <body name="81f1baa419c143b3ad7b1d8f99d2e435__pelvis_contour_link" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="0.001" pos="0.0 0.0 0.0" diaginertia="1e-06 1e-06 1e-06" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="pelvis_contour_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+        <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="pelvis_contour_link" contype="1" conaffinity="1" />
+      </body>
+      <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_hip_pitch_link" pos="0.0 0.064452 -0.1027" quat="1.0 0.0 0.0 0.0">
+        <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_hip_pitch_joint" type="hinge" axis="0.0 1.0 0.0" range="-2.5307 2.8798" />
+        <inertial mass="1.35" pos="0.002741 0.047791 -0.02606" fullinertia="0.001811 0.0014193 0.0012812 3.68e-05 -3.44e-05 0.000171" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_hip_pitch_link" material="81f1baa419c143b3ad7b1d8f99d2e435__dark" />
+        <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_hip_pitch_link" contype="1" conaffinity="1" />
+        <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_hip_roll_link" pos="0.0 0.052 -0.030465" quat="0.9961786849744957 0.0 -0.08733858026373247 0.0">
+          <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_hip_roll_joint" type="hinge" axis="1.0 0.0 0.0" range="-0.5236 2.9671" />
+          <inertial mass="1.52" pos="0.029812 -0.001045 -0.087934" fullinertia="0.0023773 0.0024123 0.0016595 -3.8e-06 -0.0003908 1.84e-05" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_hip_roll_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_hip_roll_link" contype="1" conaffinity="1" />
+          <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_hip_yaw_link" pos="0.025001 0.0 -0.12412" quat="1.0 0.0 0.0 0.0">
+            <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_hip_yaw_joint" type="hinge" axis="0.0 0.0 1.0" range="-2.7576 2.7576" />
+            <inertial mass="1.702" pos="-0.057709 -0.010981 -0.15078" fullinertia="0.0057774 0.0076124 0.003149 -0.0005411 -0.0023948 -0.0007072" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_hip_yaw_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+            <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_hip_yaw_link" contype="1" conaffinity="1" />
+            <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_knee_link" pos="-0.078273 0.0021489 -0.17734" quat="0.9961786849744957 0.0 0.08733858026373247 0.0">
+              <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_knee_joint" type="hinge" axis="0.0 1.0 0.0" range="-0.087267 2.8798" />
+              <inertial mass="1.932" pos="0.005457 0.003964 -0.12074" fullinertia="0.011329 0.011277 0.0015168 4.82e-05 -4.49e-05 -0.0007146" />
+              <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_knee_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+              <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_knee_link" contype="1" conaffinity="1" />
+              <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_ankle_pitch_link" pos="0.0 -9.4445e-05 -0.30001" quat="1.0 0.0 0.0 0.0">
+                <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_ankle_pitch_joint" type="hinge" axis="0.0 1.0 0.0" range="-0.87267 0.5236" />
+                <inertial mass="0.074" pos="-0.007269 0.0 0.011137" fullinertia="8.4e-06 1.89e-05 1.26e-05 0.0 -2.9e-06 0.0" />
+                <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_ankle_pitch_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+                <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_ankle_pitch_link" contype="1" conaffinity="1" />
+                <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_ankle_roll_link" pos="0.0 0.0 -0.017558" quat="1.0 0.0 0.0 0.0">
+                  <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_ankle_roll_joint" type="hinge" axis="1.0 0.0 0.0" range="-0.2618 0.2618" />
+                  <inertial mass="0.608" pos="0.026505 0.0 -0.016425" fullinertia="0.0002231 0.0016161 0.0016667 2e-07 8.91e-05 -1e-07" />
+                  <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_ankle_roll_link" material="81f1baa419c143b3ad7b1d8f99d2e435__dark" />
+                  <geom group="3" pos="-0.05 0.025 -0.03" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.005" contype="1" conaffinity="1" />
+                  <geom group="3" pos="-0.05 -0.025 -0.03" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.005" contype="1" conaffinity="1" />
+                  <geom group="3" pos="0.12 0.03 -0.03" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.005" contype="1" conaffinity="1" />
+                  <geom group="3" pos="0.12 -0.03 -0.03" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.005" contype="1" conaffinity="1" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_hip_pitch_link" pos="0.0 -0.064452 -0.1027" quat="1.0 0.0 0.0 0.0">
+        <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_hip_pitch_joint" type="hinge" axis="0.0 1.0 0.0" range="-2.5307 2.8798" />
+        <inertial mass="1.35" pos="0.002741 -0.047791 -0.02606" fullinertia="0.001811 0.0014193 0.0012812 -3.68e-05 -3.44e-05 -0.000171" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_hip_pitch_link" material="81f1baa419c143b3ad7b1d8f99d2e435__dark" />
+        <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_hip_pitch_link" contype="1" conaffinity="1" />
+        <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_hip_roll_link" pos="0.0 -0.052 -0.030465" quat="0.9961786849744957 0.0 -0.08733858026373247 0.0">
+          <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_hip_roll_joint" type="hinge" axis="1.0 0.0 0.0" range="-2.9671 0.5236" />
+          <inertial mass="1.52" pos="0.029812 0.001045 -0.087934" fullinertia="0.0023773 0.0024123 0.0016595 3.8e-06 -0.0003908 -1.84e-05" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_hip_roll_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_hip_roll_link" contype="1" conaffinity="1" />
+          <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_hip_yaw_link" pos="0.025001 0.0 -0.12412" quat="1.0 0.0 0.0 0.0">
+            <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_hip_yaw_joint" type="hinge" axis="0.0 0.0 1.0" range="-2.7576 2.7576" />
+            <inertial mass="1.702" pos="-0.057709 0.010981 -0.15078" fullinertia="0.0057774 0.0076124 0.003149 0.0005411 -0.0023948 0.0007072" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_hip_yaw_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+            <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_hip_yaw_link" contype="1" conaffinity="1" />
+            <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_knee_link" pos="-0.078273 -0.0021489 -0.17734" quat="0.9961786849744957 0.0 0.08733858026373247 0.0">
+              <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_knee_joint" type="hinge" axis="0.0 1.0 0.0" range="-0.087267 2.8798" />
+              <inertial mass="1.932" pos="0.005457 -0.003964 -0.12074" fullinertia="0.011329 0.011277 0.0015168 -4.82e-05 4.49e-05 0.0007146" />
+              <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_knee_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+              <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_knee_link" contype="1" conaffinity="1" />
+              <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_ankle_pitch_link" pos="0.0 9.4445e-05 -0.30001" quat="1.0 0.0 0.0 0.0">
+                <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_ankle_pitch_joint" type="hinge" axis="0.0 1.0 0.0" range="-0.87267 0.5236" />
+                <inertial mass="0.074" pos="-0.007269 0.0 0.011137" fullinertia="8.4e-06 1.89e-05 1.26e-05 0.0 -2.9e-06 0.0" />
+                <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_ankle_pitch_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+                <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_ankle_pitch_link" contype="1" conaffinity="1" />
+                <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_ankle_roll_link" pos="0.0 0.0 -0.017558" quat="1.0 0.0 0.0 0.0">
+                  <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_ankle_roll_joint" type="hinge" axis="1.0 0.0 0.0" range="-0.2618 0.2618" />
+                  <inertial mass="0.608" pos="0.026505 0.0 -0.016425" fullinertia="0.0002231 0.0016161 0.0016667 -2e-07 8.91e-05 1e-07" />
+                  <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_ankle_roll_link" material="81f1baa419c143b3ad7b1d8f99d2e435__dark" />
+                  <geom group="3" pos="-0.05 0.025 -0.03" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.005" contype="1" conaffinity="1" />
+                  <geom group="3" pos="-0.05 -0.025 -0.03" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.005" contype="1" conaffinity="1" />
+                  <geom group="3" pos="0.12 0.03 -0.03" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.005" contype="1" conaffinity="1" />
+                  <geom group="3" pos="0.12 -0.03 -0.03" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.005" contype="1" conaffinity="1" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="81f1baa419c143b3ad7b1d8f99d2e435__torso_link" pos="-0.0039635 0.0 0.044" quat="1.0 0.0 0.0 0.0">
+        <joint name="81f1baa419c143b3ad7b1d8f99d2e435__waist_yaw_joint" type="hinge" axis="0.0 0.0 1.0" range="-2.618 2.618" />
+        <inertial mass="6.78" pos="0.000931 0.000346 0.15082" fullinertia="0.05905 0.047014 0.025652 3.3302e-05 -0.0017715 -2.2399e-05" />
+        <geom group="2" pos="0.0039635 0.0 -0.044" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="torso_link_23dof_rev_1_0" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+        <geom group="3" pos="0.0039635 0.0 -0.044" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="torso_link_23dof_rev_1_0" contype="1" conaffinity="1" />
+        <body name="81f1baa419c143b3ad7b1d8f99d2e435__logo_link" pos="0.0039635 0.0 -0.044" quat="1.0 0.0 0.0 0.0">
+          <inertial mass="0.001" pos="0.0 0.0 0.0" diaginertia="1e-06 1e-06 1e-06" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="logo_link" material="81f1baa419c143b3ad7b1d8f99d2e435__dark" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="logo_link" contype="1" conaffinity="1" />
+        </body>
+        <body name="81f1baa419c143b3ad7b1d8f99d2e435__head_link" pos="0.0039635 0.0 -0.044" quat="1.0 0.0 0.0 0.0">
+          <inertial mass="1.036" pos="0.005267 0.000299 0.449869" fullinertia="0.004085051 0.004185212 0.001807911 -2.543e-06 -6.9455e-05 -3.726e-06" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="head_link" material="81f1baa419c143b3ad7b1d8f99d2e435__dark" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="head_link" contype="1" conaffinity="1" />
+        </body>
+        <body name="81f1baa419c143b3ad7b1d8f99d2e435__imu_in_torso" pos="-0.03959 -0.00224 0.14792" quat="1.0 0.0 0.0 0.0">
+          <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+        </body>
+        <body name="81f1baa419c143b3ad7b1d8f99d2e435__d435_link" pos="0.0576235 0.01753 0.42987" quat="0.9149596678498247 0.0 0.40354529635239006 0.0">
+          <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+        </body>
+        <body name="81f1baa419c143b3ad7b1d8f99d2e435__mid360_link" pos="0.0002835 3e-05 0.41618" quat="0.9997985784932998 0.0 0.020069938783589012 0.0">
+          <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+        </body>
+        <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_shoulder_pitch_link" pos="0.0039563 0.10022 0.24778" quat="0.9902640743722195 0.13920148374281427 1.3872204401988457e-05 -9.868683842420437e-05">
+          <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_shoulder_pitch_joint" type="hinge" axis="0.0 1.0 0.0" range="-3.0892 2.6704" />
+          <inertial mass="0.718" pos="0.0 0.035892 -0.011628" fullinertia="0.0004291 0.000453 0.000423 -9.2e-06 6.4e-06 2.26e-05" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_shoulder_pitch_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+          <geom group="3" pos="0.0 0.04 -0.01" quat="0.7071067811865476 0.0 0.7071067811865475 0.0" class="collision" type="cylinder" size="0.03 0.025" contype="1" conaffinity="1" />
+          <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_shoulder_roll_link" pos="0.0 0.038 -0.013831" quat="0.9902682552548409 -0.1391717738427347 0.0 0.0">
+            <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_shoulder_roll_joint" type="hinge" axis="1.0 0.0 0.0" range="-1.5882 2.2515" />
+            <inertial mass="0.643" pos="-0.000227 0.00727 -0.063243" fullinertia="0.0006177 0.0006912 0.0003894 -1e-06 8.7e-06 -5.3e-06" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_shoulder_roll_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+            <geom group="3" pos="-0.004 0.006 -0.053" quat="1.0 0.0 0.0 0.0" class="collision" type="cylinder" size="0.03 0.015" contype="1" conaffinity="1" />
+            <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_shoulder_yaw_link" pos="0.0 0.00624 -0.1032" quat="1.0 0.0 0.0 0.0">
+              <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_shoulder_yaw_joint" type="hinge" axis="0.0 0.0 1.0" range="-2.618 2.618" />
+              <inertial mass="0.734" pos="0.010773 -0.002949 -0.072009" fullinertia="0.0009988 0.0010605 0.0004354 7.9e-06 0.0001412 -2.86e-05" />
+              <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_shoulder_yaw_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+              <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_shoulder_yaw_link" contype="1" conaffinity="1" />
+              <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_elbow_link" pos="0.015783 0.0 -0.080518" quat="1.0 0.0 0.0 0.0">
+                <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_elbow_joint" type="hinge" axis="0.0 1.0 0.0" range="-1.0472 2.0944" />
+                <inertial mass="0.6" pos="0.064956 0.004454 -0.010062" fullinertia="0.0002891 0.0004152 0.0004197 6.53e-05 1.72e-05 -5.6e-06" />
+                <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_elbow_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+                <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_elbow_link" contype="1" conaffinity="1" />
+                <body name="81f1baa419c143b3ad7b1d8f99d2e435__left_wrist_roll_rubber_hand" pos="0.1 0.00188791 -0.01" quat="1.0 0.0 0.0 0.0">
+                  <joint name="81f1baa419c143b3ad7b1d8f99d2e435__left_wrist_roll_joint" type="hinge" axis="1.0 0.0 0.0" range="-1.972222054 1.972222054" />
+                  <inertial mass="0.35692864" pos="0.1079465665 0.00163511945 0.00202244863" fullinertia="0.00019613494735 0.00200280358206 0.00194181412808 -4.19816908e-06 -3.95086058e-05 2.49774203e-06" />
+                  <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="left_wrist_roll_rubber_hand" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+                  <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_wrist_roll_rubber_hand" contype="1" conaffinity="1" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_shoulder_pitch_link" pos="0.0039563 -0.10021 0.24778" quat="0.9902640743722195 -0.13920148374281427 1.3872204401988457e-05 9.868683842420437e-05">
+          <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_shoulder_pitch_joint" type="hinge" axis="0.0 1.0 0.0" range="-3.0892 2.6704" />
+          <inertial mass="0.718" pos="0.0 -0.035892 -0.011628" fullinertia="0.0004291 0.000453 0.000423 9.2e-06 6.4e-06 -2.26e-05" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_shoulder_pitch_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+          <geom group="3" pos="0.0 -0.04 -0.01" quat="0.7071067811865476 0.0 0.7071067811865475 0.0" class="collision" type="cylinder" size="0.03 0.025" contype="1" conaffinity="1" />
+          <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_shoulder_roll_link" pos="0.0 -0.038 -0.013831" quat="0.9902682552548409 0.1391717738427347 0.0 0.0">
+            <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_shoulder_roll_joint" type="hinge" axis="1.0 0.0 0.0" range="-2.2515 1.5882" />
+            <inertial mass="0.643" pos="-0.000227 -0.00727 -0.063243" fullinertia="0.0006177 0.0006912 0.0003894 1e-06 8.7e-06 5.3e-06" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_shoulder_roll_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+            <geom group="3" pos="-0.004 -0.006 -0.053" quat="1.0 0.0 0.0 0.0" class="collision" type="cylinder" size="0.03 0.015" contype="1" conaffinity="1" />
+            <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_shoulder_yaw_link" pos="0.0 -0.00624 -0.1032" quat="1.0 0.0 0.0 0.0">
+              <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_shoulder_yaw_joint" type="hinge" axis="0.0 0.0 1.0" range="-2.618 2.618" />
+              <inertial mass="0.734" pos="0.010773 0.002949 -0.072009" fullinertia="0.0009988 0.0010605 0.0004354 -7.9e-06 0.0001412 2.86e-05" />
+              <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_shoulder_yaw_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+              <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_shoulder_yaw_link" contype="1" conaffinity="1" />
+              <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_elbow_link" pos="0.015783 0.0 -0.080518" quat="1.0 0.0 0.0 0.0">
+                <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_elbow_joint" type="hinge" axis="0.0 1.0 0.0" range="-1.0472 2.0944" />
+                <inertial mass="0.6" pos="0.064956 -0.004454 -0.010062" fullinertia="0.0002891 0.0004152 0.0004197 -6.53e-05 1.72e-05 5.6e-06" />
+                <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_elbow_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+                <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_elbow_link" contype="1" conaffinity="1" />
+                <body name="81f1baa419c143b3ad7b1d8f99d2e435__right_wrist_roll_rubber_hand" pos="0.1 -0.00188791 -0.01" quat="1.0 0.0 0.0 0.0">
+                  <joint name="81f1baa419c143b3ad7b1d8f99d2e435__right_wrist_roll_joint" type="hinge" axis="1.0 0.0 0.0" range="-1.972222054 1.972222054" />
+                  <inertial mass="0.35692864" pos="0.1079465665 -0.00163511945 0.00202244863" fullinertia="0.00019613494735 0.00200280358206 0.00194181412808 4.19816908e-06 -3.95086058e-05 -2.49774203e-06" />
+                  <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="right_wrist_roll_rubber_hand" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+                  <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_wrist_roll_rubber_hand" contype="1" conaffinity="1" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="81f1baa419c143b3ad7b1d8f99d2e435__head_servo_link" pos="0.0039635 0.0 -0.047" quat="1.0 0.0 0.0 0.0">
+          <inertial mass="0.54796" pos="0.0012943 -0.00018754 0.49801" fullinertia="0.00057097 0.0006971 0.00094194 -8.8657e-07 -1.925e-05 3.4522e-06" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="head_servo_link" material="81f1baa419c143b3ad7b1d8f99d2e435__dark" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="head_servo_link" contype="1" conaffinity="1" />
+          <camera name="81f1baa419c143b3ad7b1d8f99d2e435__camera" pos="0.0632 5e-06 0.4783" quat="-0.4801 -0.4978 0.4792 0.5404" />
+          <body name="81f1baa419c143b3ad7b1d8f99d2e435__xl330_link" pos="0.030518 0.0 0.52486" quat="0.9998003265172705 0.0 0.019982669890667267 0.0">
+            <joint name="81f1baa419c143b3ad7b1d8f99d2e435__xl330_joint" type="hinge" axis="0.0 0.0 1.0" range="-0.8727 0.8727" />
+            <inertial mass="0.047" pos="0.01384 -0.000511 0.0098" fullinertia="1.051e-05 2.5342e-05 2.3459e-05 -5.6e-06 7.016e-07 -6.04e-07" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="xl330_link" material="81f1baa419c143b3ad7b1d8f99d2e435__dark" />
+            <body name="81f1baa419c143b3ad7b1d8f99d2e435__d455_link" pos="0.0295 0.0 0.013" quat="1.0 0.0 0.0 0.0">
+              <joint name="81f1baa419c143b3ad7b1d8f99d2e435__d455_joint" type="hinge" axis="0.0 1.0 0.0" range="-0.3491 1.5708" />
+              <inertial mass="0.096" pos="0.030219 -0.000416 -0.011779" fullinertia="0.0001232 0.000106321 0.000194649 -3.1e-08 3.1246e-05 -5e-09" />
+              <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="d455_link" material="81f1baa419c143b3ad7b1d8f99d2e435__white" />
+              <geom group="3" pos="0.03 0.0 -0.01" quat="0.7071067811865476 0.7071067811865475 0.0 0.0" class="collision" type="cylinder" size="0.015 0.05" contype="1" conaffinity="1" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="81f1baa419c143b3ad7b1d8f99d2e435__imu_in_pelvis" pos="0.04525 0.0 -0.08339" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      </body>
+    </body>
+    <body name="ddc21ebc078749edb4b6ed59940e181a__base" pos="0.0 -1.5 0.85" quat="1.0 0.0 0.0 0.0">
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link0" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="2.3966" pos="-0.0172 0.0004 0.0745" fullinertia="0.009 0.0115 0.0085 0.0 0.002 0.0" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="link0" material="link0_58cca3ed__tex_mat" />
+        <geom group="3" name="ddc21ebc078749edb4b6ed59940e181a__fr3_link0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="link0_1" contype="1" conaffinity="1" />
+        <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link0_accelerometer_top" pos="-0.017402 -0.007872 0.04715" quat="-3.673205103346574e-06 0.9999999999932537 0.0 0.0">
+          <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+        </body>
+        <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link0_accelerometer_bottom" pos="-0.019739 0.0015506 0.05075" quat="0.7071054825112363 0.0 0.0 -0.7071080798594735">
+          <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+        </body>
+        <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link1" pos="0.0 0.0 0.333" quat="1.0 0.0 0.0 0.0">
+          <joint name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint1" type="hinge" axis="0.0 0.0 1.0" range="-2.9007 2.9007" damping="0.003" frictionloss="0.2" />
+          <inertial mass="2.9274653454" pos="4.128e-07 -0.0181251324 -0.038603597" fullinertia="0.023927316485107913 0.0224821613275756 0.006350098258530016 1.3317903455714081e-05 -0.00011404774918616684 -0.0019950320628240115" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="link1" material="link1_69162c39__tex_mat" />
+          <geom group="3" name="ddc21ebc078749edb4b6ed59940e181a__fr3_link1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="link1_1" contype="1" conaffinity="1" />
+          <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link1_accelerometer_top" pos="0.017402 -0.093352 -0.00787" quat="-2.5973434669646147e-06 2.597353007557415e-06 -0.7071080798547033 0.707105482506466">
+            <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+          </body>
+          <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link1_accelerometer_bottom" pos="0.01974 -0.08975 0.00155" quat="0.4999981633974483 -0.49999999999662686 0.49999999999662686 0.5000018366025516">
+            <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+          </body>
+          <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link2" pos="0.0 0.0 0.0" quat="0.7071067811865474 -0.7071067811865477 0.0 0.0">
+            <joint name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint2" type="hinge" axis="0.0 0.0 1.0" range="-1.8361 1.8361" damping="0.003" frictionloss="0.2" />
+            <inertial mass="2.9355370338" pos="0.0031828864 -0.0743221644 0.0088146084" fullinertia="0.041938946257609425 0.02514514885014724 0.06170214472888839 0.00020257331521090626 0.004077784227179924 -0.0042252158006570156" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="link2" material="link2_cb95af3d__tex_mat" />
+            <geom group="3" name="ddc21ebc078749edb4b6ed59940e181a__fr3_link2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="link2_1" contype="1" conaffinity="1" />
+            <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link2_accelerometer_top" pos="0.017403 -0.11715 0.00787" quat="-2.5973434669646147e-06 -2.597353007557415e-06 0.7071080798547033 0.707105482506466">
+              <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+            </body>
+            <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link2_accelerometer_bottom" pos="0.019737 -0.11875 -0.00155" quat="0.4999981633974483 0.49999999999662686 -0.49999999999662686 0.5000018366025516">
+              <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+            </body>
+            <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link3" pos="0.0 -0.316 0.0" quat="0.7071067811865474 0.7071067811865477 0.0 0.0">
+              <joint name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint3" type="hinge" axis="0.0 0.0 1.0" range="-2.9007 2.9007" damping="0.003" frictionloss="0.2" />
+              <inertial mass="2.2449013699" pos="0.0407015686 -0.0048200565 -0.0289730823" fullinertia="0.02410142547240885 0.01974053266708178 0.019044494482244823 0.002404694559042109 -0.002856269270114313 -0.002104212683891874" />
+              <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="link3" material="link3_6e83be5f__tex_mat" />
+              <geom group="3" name="ddc21ebc078749edb4b6ed59940e181a__fr3_link3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="link3_1" contype="1" conaffinity="1" />
+              <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link3_accelerometer_top" pos="0.065099 0.077352 -0.00787" quat="0.7071054825112363 -0.7071080798594735 0.0 0.0">
+                <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+              </body>
+              <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link3_accelerometer_bottom" pos="0.062769 0.073756 0.00155" quat="0.4999981633974483 0.49999999999662686 0.49999999999662686 -0.5000018366025516">
+                <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+              </body>
+              <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link4" pos="0.0825 0.0 0.0" quat="0.7071067811865474 0.7071067811865477 0.0 0.0">
+                <joint name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint4" type="hinge" axis="0.0 0.0 1.0" range="-3.077 -0.1169" damping="0.003" frictionloss="0.2" />
+                <inertial mass="2.6155955791" pos="-0.0459100965 0.063049296 -0.0085187868" fullinertia="0.03452998321913202 0.028881621933049058 0.04125471171146641 0.01322552265982813 0.01015142998484113 -0.0009762833870704552" />
+                <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="link4" material="link4_98b98da9__tex_mat" />
+                <geom group="3" name="ddc21ebc078749edb4b6ed59940e181a__fr3_link4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="link4_1" contype="1" conaffinity="1" />
+                <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link4_accelerometer_top" pos="-0.0651 0.046252 -0.00787" quat="-2.5973434669646147e-06 2.597353007557415e-06 0.7071080798547033 -0.707105482506466">
+                  <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+                </body>
+                <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link4_accelerometer_bottom" pos="-0.062775 0.049753 0.00155" quat="0.4999981633974483 -0.49999999999662686 0.49999999999662686 0.5000018366025516">
+                  <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+                </body>
+                <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link5" pos="-0.0825 0.384 0.0" quat="0.7071067811865474 -0.7071067811865477 0.0 0.0">
+                  <joint name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint5" type="hinge" axis="0.0 0.0 1.0" range="-2.8763 2.8763" damping="0.003" frictionloss="0.2" />
+                  <inertial mass="2.3271207594" pos="-0.0016039605 0.0292536262 -0.097296599" fullinertia="0.051610278463662895 0.04787729713371481 0.016423625579357254 -0.005715173387783472 -0.0035673167625872135 0.010673985108535986" />
+                  <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="link5" material="link5_ec30fd45__tex_mat" />
+                  <geom group="3" name="ddc21ebc078749edb4b6ed59940e181a__fr3_link5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="link5_1" contype="1" conaffinity="1" />
+                  <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link5_accelerometer_top" pos="-0.017363 0.085872 -0.00795" quat="0.7071054825112363 -0.7071080798594735 0.0 0.0">
+                    <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+                  </body>
+                  <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link5_accelerometer_bottom" pos="-0.019742 0.082275 0.00146" quat="0.4999981633974483 0.49999999999662686 0.49999999999662686 -0.5000018366025516">
+                    <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+                  </body>
+                  <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link6" pos="0.0 0.0 0.0" quat="0.7071067811865474 0.7071067811865477 0.0 0.0">
+                    <joint name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint6" type="hinge" axis="0.0 0.0 1.0" range="0.4398 4.6216" damping="0.003" frictionloss="0.2" />
+                    <inertial mass="1.8170376524" pos="0.0597131221 -0.0410294666 -0.0101692726" fullinertia="0.005412333594383447 0.014058329545509979 0.016080817924212554 0.006193456360285834 0.0014219289306117652 -0.0013140753741120031" />
+                    <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="link6" material="link6_937762b5__tex_mat" />
+                    <geom group="3" name="ddc21ebc078749edb4b6ed59940e181a__fr3_link6_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="link6_1" contype="1" conaffinity="1" />
+                    <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link7" pos="0.088 0.0 0.0" quat="0.7071067811865474 0.7071067811865477 0.0 0.0">
+                      <joint name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint7" type="hinge" axis="0.0 0.0 1.0" range="-3.0508 3.0508" damping="0.003" frictionloss="0.2" />
+                      <inertial mass="0.6271432862" pos="0.0045225817 0.0086261921 -0.0161633251" fullinertia="0.00021092389150104718 0.00017718568002411474 6.271432862000001e-05 -2.433299114461931e-05 4.564480393778983e-05 8.744070223226438e-05" />
+                      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="link7" material="link7_8d25f2b1__tex_mat" />
+                      <geom group="3" name="ddc21ebc078749edb4b6ed59940e181a__fr3_link7_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="link7_1" contype="1" conaffinity="1" />
+                      <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_link8" pos="0.0 0.0 0.107" quat="1.0 0.0 0.0 0.0">
+                        <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+                        <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_hand" pos="0.0 0.0 0.0" quat="0.9238795325112867 0.0 0.0 -0.3826834323650898">
+                          <inertial mass="0.6544" pos="-3.76e-05 0.0119128 0.020726" fullinertia="0.00186 0.0003 0.00174 0.0 0.0 -2e-05" />
+                          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="hand" material="hand_4f298e03__tex_mat" />
+                          <geom group="3" name="ddc21ebc078749edb4b6ed59940e181a__fr3_hand_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="hand_1" contype="1" conaffinity="1" />
+                          <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_hand_tcp" pos="0.0 0.0 0.1034" quat="1.0 0.0 0.0 0.0">
+                            <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+                          </body>
+                          <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_leftfinger" pos="0.0 0.0 0.0584" quat="1.0 0.0 0.0 0.0">
+                            <joint name="ddc21ebc078749edb4b6ed59940e181a__fr3_finger_joint1" type="slide" axis="0.0 1.0 0.0" range="0.0 0.04" damping="0.3" frictionloss="0.0" />
+                            <inertial mass="0.0291" pos="0.0 0.015285 0.0219675" fullinertia="8.49e-06 8.53e-06 2.91e-06 0.0 0.0 -1.06e-06" />
+                            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="finger" material="finger_5822523d__tex_mat" />
+                            <geom group="3" pos="0.0 0.0185 0.011" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.011 0.0075 0.01" contype="1" conaffinity="1" />
+                            <geom group="3" pos="0.0 0.0068 0.0022" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.011 0.0044 0.0019" contype="1" conaffinity="1" />
+                            <geom group="3" pos="0.0 0.0159 0.02835" quat="0.9659258262890683 0.25881904510252074 0.0 0.0" class="collision" type="box" size="0.00875 0.0035 0.01175" contype="1" conaffinity="1" />
+                            <geom group="3" pos="0.0 0.00758 0.04525" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.00875 0.0076 0.00925" contype="1" conaffinity="1" />
+                          </body>
+                          <body name="ddc21ebc078749edb4b6ed59940e181a__fr3_rightfinger" pos="0.0 0.0 0.0584" quat="6.123233995736766e-17 0.0 0.0 1.0">
+                            <joint name="ddc21ebc078749edb4b6ed59940e181a__fr3_finger_joint2" type="slide" axis="0.0 1.0 0.0" range="0.0 0.04" damping="0.3" frictionloss="0.0" />
+                            <inertial mass="0.0291" pos="0.0 0.015285 0.0219675" fullinertia="8.49e-06 8.53e-06 2.91e-06 0.0 0.0 -1.06e-06" />
+                            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="finger" material="finger_5822523d__tex_mat" />
+                            <geom group="3" pos="0.0 0.0185 0.011" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.011 0.0075 0.01" contype="1" conaffinity="1" />
+                            <geom group="3" pos="0.0 0.0068 0.0022" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.011 0.0044 0.0019" contype="1" conaffinity="1" />
+                            <geom group="3" pos="0.0 0.0159 0.02835" quat="5.914589856893349e-17 -1.5848095757158825e-17 -0.25881904510252074 0.9659258262890683" class="collision" type="box" size="0.00875 0.0035 0.01175" contype="1" conaffinity="1" />
+                            <geom group="3" pos="0.0 0.00758 0.04525" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.00875 0.0076 0.00925" contype="1" conaffinity="1" />
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="87d483bccc3942ad862bd6cc62afbe16__body" pos="-9.929263771163017 -9.809117951944165 1.1188202388599244" quat="0.7016108036707338 -0.0177734550726517 0.01803942999569363 0.7121102185987209">
+      <joint name="87d483bccc3942ad862bd6cc62afbe16__spawn" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="body" material="body_762db5c8__tex_mat" />
+      <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="body_collision" contype="1" conaffinity="1" />
+      <camera name="87d483bccc3942ad862bd6cc62afbe16__frontleft_fisheye_image" pos="0.42 -2.5000423192977905e-05 -1.9886493682896855e-06" quat="0.5 0.5 -0.5 -0.5" fovy="88.0" />
+      <camera name="87d483bccc3942ad862bd6cc62afbe16__frontleft_depth_in_visual_frame" pos="0.42 0.0 0.0" quat="0.5 0.5 -0.5 -0.5" fovy="88.0" />
+      <camera name="87d483bccc3942ad862bd6cc62afbe16__frontright_fisheye_image" pos="0.422 0.0271 -1.988649368067641e-06" quat="0.5 0.5 -0.5 -0.5" fovy="88.0" />
+      <camera name="87d483bccc3942ad862bd6cc62afbe16__frontright_depth_in_visual_frame" pos="0.422 0.0271 0.0" quat="0.5 0.5 -0.5 -0.5" fovy="88.0" />
+      <camera name="87d483bccc3942ad862bd6cc62afbe16__left_fisheye_image" pos="-0.1003 0.1258 0.0412" quat="0.7071067811865476 0.7071067811865476 0.0 0.0" fovy="88.0" />
+      <camera name="87d483bccc3942ad862bd6cc62afbe16__left_depth_in_visual_frame" pos="-0.1003 0.1258 0.0412" quat="0.7071067811865476 0.7071067811865476 0.0 0.0" fovy="88.0" />
+      <camera name="87d483bccc3942ad862bd6cc62afbe16__right_fisheye_image" pos="-0.1513 -0.1261 0.0408" quat="0.0 0.0 -0.7071067811865476 -0.7071067811865476" fovy="88.0" />
+      <camera name="87d483bccc3942ad862bd6cc62afbe16__right_depth_in_visual_frame" pos="-0.1513 -0.1261 0.0408" quat="0.0 0.0 -0.7071067811865476 -0.7071067811865476" fovy="88.0" />
+      <camera name="87d483bccc3942ad862bd6cc62afbe16__back_fisheye_image" pos="-0.4295 0.0393 0.0094" quat="0.5 0.5 0.5 0.5" fovy="88.0" />
+      <camera name="87d483bccc3942ad862bd6cc62afbe16__back_depth_in_visual_frame" pos="-0.4295 0.0393 0.0094" quat="0.5 0.5 0.5 0.5" fovy="88.0" />
+      <body name="87d483bccc3942ad862bd6cc62afbe16__base_link" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="32.86" pos="0.006394396536052227 -9.812158532440662e-05 0.0009113792330026627" diaginertia="0.13143999874591827 0.13143999874591827 0.13143999874591827" />
+      </body>
+      <body name="87d483bccc3942ad862bd6cc62afbe16__front_rail" pos="0.223 0.0 0.0805" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="1e-06" pos="0.0 0.0 0.0" diaginertia="1e-06 1e-06 1e-06" />
+      </body>
+      <body name="87d483bccc3942ad862bd6cc62afbe16__rear_rail" pos="-0.223 0.0 0.0805" quat="1.0 0.0 0.0 0.0">
+        <inertial mass="1e-06" pos="0.0 0.0 0.0" diaginertia="1e-06 1e-06 1e-06" />
+      </body>
+      <body name="87d483bccc3942ad862bd6cc62afbe16__front_left_hip" pos="0.29785 0.055 0.0" quat="1.0 0.0 0.0 0.0">
+        <joint name="87d483bccc3942ad862bd6cc62afbe16__front_left_hip_x" type="hinge" axis="1.0 0.0 0.0" range="-0.7853981633974483 0.7853981633974483" />
+        <inertial mass="1.68" pos="-0.005374345928430557 0.012841847725212574 9.875232353806496e-05" diaginertia="0.0021147398873455382 0.0018129577956607131 0.002265435737304666" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="front_left_hip" material="front_left_hip_5ad6b860__tex_mat" />
+        <body name="87d483bccc3942ad862bd6cc62afbe16__front_left_upper_leg" pos="0.0 0.110945 0.0" quat="1.0 0.0 0.0 0.0">
+          <joint name="87d483bccc3942ad862bd6cc62afbe16__front_left_hip_y" type="hinge" axis="0.0 1.0 0.0" range="-0.8988445647770796 2.2951079663725436" />
+          <inertial mass="2.34" pos="0.005142373498529196 -0.0024323679972440004 -0.12100915610790253" diaginertia="0.02755964961185679 0.027354914287651046 0.002848145546743553" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="front_left_upper_leg" material="front_left_upper_leg_bf264b76__tex_mat" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_upper_leg_collision" contype="1" conaffinity="1" />
+          <body name="87d483bccc3942ad862bd6cc62afbe16__front_left_lower_leg" pos="0.025 0.0 -0.3205" quat="1.0 0.0 0.0 0.0">
+            <joint name="87d483bccc3942ad862bd6cc62afbe16__front_left_knee" type="hinge" axis="0.0 1.0 0.0" range="-2.7929 -0.254801" />
+            <inertial mass="0.35" pos="0.00225794012658298 4.607596201822162e-05 -0.1800822913646698" diaginertia="0.003999022654901177 0.0040503157598010785 0.0001493402097647426" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="front_left_lower_leg" material="front_left_lower_leg_451daa3f__tex_mat" />
+            <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_lower_leg_collision" contype="1" conaffinity="1" />
+            <geom group="3" pos="0.0 0.0 -0.3365" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.036" contype="1" conaffinity="1" />
+          </body>
+        </body>
+      </body>
+      <body name="87d483bccc3942ad862bd6cc62afbe16__front_right_hip" pos="0.29785 -0.055 0.0" quat="1.0 0.0 0.0 0.0">
+        <joint name="87d483bccc3942ad862bd6cc62afbe16__front_right_hip_x" type="hinge" axis="1.0 0.0 0.0" range="-0.7853981633974483 0.7853981633974483" />
+        <inertial mass="1.68" pos="-0.005374345928430557 -0.012841847725212574 -9.875232353806496e-05" diaginertia="0.0021147398873455382 0.0018129577956607131 0.002265435737304666" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="front_right_hip" material="front_right_hip_37d55e85__tex_mat" />
+        <body name="87d483bccc3942ad862bd6cc62afbe16__front_right_upper_leg" pos="0.0 -0.110945 0.0" quat="1.0 0.0 0.0 0.0">
+          <joint name="87d483bccc3942ad862bd6cc62afbe16__front_right_hip_y" type="hinge" axis="0.0 1.0 0.0" range="-0.8988445647770796 2.2951079663725436" />
+          <inertial mass="2.34" pos="0.005142373498529196 0.0024323677644133568 -0.12100915610790253" diaginertia="0.02755964678927691 0.02735491706466737 0.0028481453594764797" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="front_right_upper_leg" material="front_right_upper_leg_90811a89__tex_mat" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_upper_leg_collision" contype="1" conaffinity="1" />
+          <body name="87d483bccc3942ad862bd6cc62afbe16__front_right_lower_leg" pos="0.025 0.0 -0.3205" quat="1.0 0.0 0.0 0.0">
+            <joint name="87d483bccc3942ad862bd6cc62afbe16__front_right_knee" type="hinge" axis="0.0 1.0 0.0" range="-2.7929 -0.247563" />
+            <inertial mass="0.35" pos="0.00225794012658298 4.607596201822162e-05 -0.1800822913646698" diaginertia="0.003999022654901177 0.0040503157598010785 0.0001493402097647426" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="front_right_lower_leg" material="front_right_lower_leg_be4a1178__tex_mat" />
+            <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_lower_leg_collision" contype="1" conaffinity="1" />
+            <geom group="3" pos="0.0 0.0 -0.3365" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.036" contype="1" conaffinity="1" />
+          </body>
+        </body>
+      </body>
+      <body name="87d483bccc3942ad862bd6cc62afbe16__rear_left_hip" pos="-0.29785 0.055 0.0" quat="1.0 0.0 0.0 0.0">
+        <joint name="87d483bccc3942ad862bd6cc62afbe16__rear_left_hip_x" type="hinge" axis="1.0 0.0 0.0" range="-0.7853981633974483 0.7853981633974483" />
+        <inertial mass="1.68" pos="-0.005374345928430557 -0.012841847725212574 -9.875232353806496e-05" diaginertia="0.0021147398873455382 0.0018129577956607131 0.002265435737304666" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="rear_left_hip" material="rear_left_hip_942d4dba__tex_mat" />
+        <body name="87d483bccc3942ad862bd6cc62afbe16__rear_left_upper_leg" pos="0.0 0.110945 0.0" quat="1.0 0.0 0.0 0.0">
+          <joint name="87d483bccc3942ad862bd6cc62afbe16__rear_left_hip_y" type="hinge" axis="0.0 1.0 0.0" range="-0.8988445647770796 2.2951079663725436" />
+          <inertial mass="2.34" pos="0.005142373498529196 -0.0024323679972440004 -0.12100915610790253" diaginertia="0.02755964961185679 0.027354914287651046 0.002848145546743553" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="rear_left_upper_leg" material="rear_left_upper_leg_9e4c4c64__tex_mat" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_upper_leg_collision" contype="1" conaffinity="1" />
+          <body name="87d483bccc3942ad862bd6cc62afbe16__rear_left_lower_leg" pos="0.025 0.0 -0.3205" quat="1.0 0.0 0.0 0.0">
+            <joint name="87d483bccc3942ad862bd6cc62afbe16__rear_left_knee" type="hinge" axis="0.0 1.0 0.0" range="-2.7929 -0.267153" />
+            <inertial mass="0.35" pos="0.00225794012658298 4.607596201822162e-05 -0.1800822913646698" diaginertia="0.003999022654901177 0.0040503157598010785 0.0001493402097647426" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="rear_left_lower_leg" material="rear_left_lower_leg_2725d4ba__tex_mat" />
+            <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="left_lower_leg_collision" contype="1" conaffinity="1" />
+            <geom group="3" pos="0.0 0.0 -0.3365" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.036" contype="1" conaffinity="1" />
+          </body>
+        </body>
+      </body>
+      <body name="87d483bccc3942ad862bd6cc62afbe16__rear_right_hip" pos="-0.29785 -0.055 0.0" quat="1.0 0.0 0.0 0.0">
+        <joint name="87d483bccc3942ad862bd6cc62afbe16__rear_right_hip_x" type="hinge" axis="1.0 0.0 0.0" range="-0.7853981633974483 0.7853981633974483" />
+        <inertial mass="1.68" pos="-0.005374345928430557 -0.012841847725212574 -9.875232353806496e-05" diaginertia="0.0021147398873455382 0.0018129577956607131 0.002265435737304666" />
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="rear_right_hip" material="rear_right_hip_d528b6e6__tex_mat" />
+        <body name="87d483bccc3942ad862bd6cc62afbe16__rear_right_upper_leg" pos="0.0 -0.110945 0.0" quat="1.0 0.0 0.0 0.0">
+          <joint name="87d483bccc3942ad862bd6cc62afbe16__rear_right_hip_y" type="hinge" axis="0.0 1.0 0.0" range="-0.8988445647770796 2.2951079663725436" />
+          <inertial mass="2.34" pos="0.005142373498529196 0.0024323677644133568 -0.12100915610790253" diaginertia="0.02755964678927691 0.02735491706466737 0.0028481453594764797" />
+          <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="rear_right_upper_leg" material="rear_right_upper_leg_1ee51357__tex_mat" />
+          <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_upper_leg_collision" contype="1" conaffinity="1" />
+          <body name="87d483bccc3942ad862bd6cc62afbe16__rear_right_lower_leg" pos="0.025 0.0 -0.3205" quat="1.0 0.0 0.0 0.0">
+            <joint name="87d483bccc3942ad862bd6cc62afbe16__rear_right_knee" type="hinge" axis="0.0 1.0 0.0" range="-2.7929 -0.257725" />
+            <inertial mass="0.35" pos="0.00225794012658298 4.607596201822162e-05 -0.1800822913646698" diaginertia="0.003999022654901177 0.0040503157598010785 0.0001493402097647426" />
+            <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="mesh" mesh="rear_right_lower_leg" material="rear_right_lower_leg_9f815119__tex_mat" />
+            <geom group="3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="mesh" mesh="right_lower_leg_collision" contype="1" conaffinity="1" />
+            <geom group="3" pos="0.0 0.0 -0.3365" quat="1.0 0.0 0.0 0.0" class="collision" type="sphere" size="0.036" contype="1" conaffinity="1" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="procedural__facility_floor__0" pos="0.0 0.0 0.05" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="15.2 12.2 0.05" material="procedural__facility_floor__0_material" />
+      <geom group="3" name="procedural__facility_floor__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="15.2 12.2 0.05" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__facility_shell__0" pos="0.0 12.0 1.85" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="15.1 0.1 1.75" material="procedural__facility_shell__0_material" />
+      <geom group="3" name="procedural__facility_shell__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="15.1 0.1 1.75" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      <body name="procedural__facility_shell__1" pos="-13.3 -24.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="1.8 0.1 1.75" material="procedural__facility_shell__1_material" />
+        <geom group="3" name="procedural__facility_shell__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="1.8 0.1 1.75" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__facility_shell__2" pos="3.3 -24.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="11.8 0.1 1.75" material="procedural__facility_shell__2_material" />
+        <geom group="3" name="procedural__facility_shell__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="11.8 0.1 1.75" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__facility_shell__3" pos="-10.0 -24.0 1.5" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="1.5 0.1 0.25" material="procedural__facility_shell__3_material" />
+        <geom group="3" name="procedural__facility_shell__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="1.5 0.1 0.25" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__facility_shell__4" pos="15.0 -12.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.1 11.9 1.75" material="procedural__facility_shell__4_material" />
+        <geom group="3" name="procedural__facility_shell__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.1 11.9 1.75" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__facility_shell__5" pos="-15.0 -12.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.1 11.9 1.75" material="procedural__facility_shell__5_material" />
+        <geom group="3" name="procedural__facility_shell__5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.1 11.9 1.75" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+    </body>
+    <body name="procedural__west_partition_south__0" pos="-5.0 -9.75 1.85" quat="0.7071067811865475 0.0 0.0 0.7071067811865475">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="2.25 0.1 1.75" material="procedural__west_partition_south__0_material" />
+      <geom group="3" name="procedural__west_partition_south__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="2.25 0.1 1.75" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__west_partition_middle__0" pos="-5.0 0.0 1.85" quat="0.7071067811865475 0.0 0.0 0.7071067811865475">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="4.5 0.1 1.75" material="procedural__west_partition_middle__0_material" />
+      <geom group="3" name="procedural__west_partition_middle__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="4.5 0.1 1.75" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__west_partition_north__0" pos="-5.0 9.75 1.85" quat="0.7071067811865475 0.0 0.0 0.7071067811865475">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="2.25 0.1 1.75" material="procedural__west_partition_north__0_material" />
+      <geom group="3" name="procedural__west_partition_north__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="2.25 0.1 1.75" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__east_partition_south__0" pos="5.0 -9.75 1.85" quat="0.7071067811865475 0.0 0.0 0.7071067811865475">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="2.25 0.1 1.75" material="procedural__east_partition_south__0_material" />
+      <geom group="3" name="procedural__east_partition_south__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="2.25 0.1 1.75" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__east_partition_middle__0" pos="5.0 0.0 1.85" quat="0.7071067811865475 0.0 0.0 0.7071067811865475">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="4.5 0.1 1.75" material="procedural__east_partition_middle__0_material" />
+      <geom group="3" name="procedural__east_partition_middle__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="4.5 0.1 1.75" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__east_partition_north__0" pos="5.0 9.75 1.85" quat="0.7071067811865475 0.0 0.0 0.7071067811865475">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="2.25 0.1 1.75" material="procedural__east_partition_north__0_material" />
+      <geom group="3" name="procedural__east_partition_north__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="2.25 0.1 1.75" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__west_room_divider__0" pos="-10.0 0.0 1.85" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="5.0 0.1 1.75" material="procedural__west_room_divider__0_material" />
+      <geom group="3" name="procedural__west_room_divider__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="5.0 0.1 1.75" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__east_room_divider__0" pos="10.0 0.0 1.85" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="5.0 0.1 1.75" material="procedural__east_room_divider__0_material" />
+      <geom group="3" name="procedural__east_room_divider__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="5.0 0.1 1.75" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+    </body>
+    <body name="procedural__sorting_table__0" pos="0.0 -1.4686140000000003 0.94" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="3.0 0.7 0.06" material="procedural__sorting_table__0_material" />
+      <geom group="3" name="procedural__sorting_table__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="3.0 0.7 0.06" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      <body name="procedural__sorting_table__1" pos="-2.94 -0.6399999999999999 -0.44999999999999996" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.06 0.06 0.39" material="procedural__sorting_table__1_material" />
+        <geom group="3" name="procedural__sorting_table__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.06 0.06 0.39" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__sorting_table__2" pos="-2.94 0.6400000000000001 -0.44999999999999996" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.06 0.06 0.39" material="procedural__sorting_table__2_material" />
+        <geom group="3" name="procedural__sorting_table__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.06 0.06 0.39" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__sorting_table__3" pos="2.94 -0.6399999999999999 -0.44999999999999996" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.06 0.06 0.39" material="procedural__sorting_table__3_material" />
+        <geom group="3" name="procedural__sorting_table__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.06 0.06 0.39" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+      <body name="procedural__sorting_table__4" pos="2.94 0.6400000000000001 -0.44999999999999996" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.06 0.06 0.39" material="procedural__sorting_table__4_material" />
+        <geom group="3" name="procedural__sorting_table__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.06 0.06 0.39" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+      </body>
+    </body>
+    <body name="procedural__cube_red__0" pos="-12.0 -7.0 0.25" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__cube_red__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="13.5" pos="0.0 0.0 0.0" diaginertia="0.20249999999999999 0.20249999999999999 0.20249999999999999" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.15 0.15" material="procedural__cube_red__0_material" />
+      <geom group="3" name="procedural__cube_red__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.15 0.15" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__cube_orange__0" pos="-8.0 -3.0 0.25" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__cube_orange__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="13.5" pos="0.0 0.0 0.0" diaginertia="0.20249999999999999 0.20249999999999999 0.20249999999999999" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.15 0.15" material="procedural__cube_orange__0_material" />
+      <geom group="3" name="procedural__cube_orange__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.15 0.15" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__cube_yellow__0" pos="-12.0 8.0 0.25" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__cube_yellow__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="13.5" pos="0.0 0.0 0.0" diaginertia="0.20249999999999999 0.20249999999999999 0.20249999999999999" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.15 0.15" material="procedural__cube_yellow__0_material" />
+      <geom group="3" name="procedural__cube_yellow__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.15 0.15" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__cube_green__0" pos="-8.0 3.0 0.25" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__cube_green__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="13.5" pos="0.0 0.0 0.0" diaginertia="0.20249999999999999 0.20249999999999999 0.20249999999999999" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.15 0.15" material="procedural__cube_green__0_material" />
+      <geom group="3" name="procedural__cube_green__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.15 0.15" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__cube_blue__0" pos="12.0 8.0 0.25" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__cube_blue__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="13.5" pos="0.0 0.0 0.0" diaginertia="0.20249999999999999 0.20249999999999999 0.20249999999999999" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.15 0.15" material="procedural__cube_blue__0_material" />
+      <geom group="3" name="procedural__cube_blue__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.15 0.15" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__cube_indigo__0" pos="11.0 -8.0 0.25" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__cube_indigo__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="13.5" pos="0.0 0.0 0.0" diaginertia="0.20249999999999999 0.20249999999999999 0.20249999999999999" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.15 0.15" material="procedural__cube_indigo__0_material" />
+      <geom group="3" name="procedural__cube_indigo__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.15 0.15" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__cube_violet__0" pos="3.0 8.0 0.25" quat="1.0 0.0 0.0 0.0">
+      <joint name="procedural__cube_violet__0_free" type="free" axis="0.0 0.0 1.0" />
+      <inertial mass="13.5" pos="0.0 0.0 0.0" diaginertia="0.20249999999999999 0.20249999999999999 0.20249999999999999" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.15 0.15" material="procedural__cube_violet__0_material" />
+      <geom group="3" name="procedural__cube_violet__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.15 0.15" contype="1" conaffinity="1" friction="0.5 0.65 0.01" />
+    </body>
+    <body name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__0" pos="-7.2212315 -11.155737 0.4957675" quat="0.9996350191035251 0.026472000505893167 0.00014300000273280157 -0.005389000102986486">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.6 0.05" material="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__0_material" />
+      <geom group="3" name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.6 0.05" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+      <body name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__1" pos="0.300000404972117 2.869821802420347e-07 0.05000042762300083" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.6 0.1" material="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__1_material" />
+        <geom group="3" name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.6 0.1" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+      </body>
+      <body name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__2" pos="0.6000008099442349 5.739643587077126e-07 0.10000085524600211" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.6 0.15" material="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__2_material" />
+        <geom group="3" name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.6 0.15" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+      </body>
+      <body name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__3" pos="0.9000002263121818 -2.0129862043916091e-07 0.15000033719621597" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.6 0.2" material="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__3_material" />
+        <geom group="3" name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.6 0.2" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+      </body>
+      <body name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__4" pos="1.2000006312842997 8.568355980287379e-08 0.20000076481921725" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.6 0.25" material="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__4_material" />
+        <geom group="3" name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.6 0.25" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+      </body>
+      <body name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__5" pos="1.5000000363145416 3.6188410135196136e-07 0.2500011924416381" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.15 0.6 0.3" material="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__5_material" />
+        <geom group="3" name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.15 0.6 0.3" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+      </body>
+      <body name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__6" pos="1.9500001927033948 2.8900166704204366e-07 0.2500012413381927" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.3 0.6 0.3" material="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__6_material" />
+        <geom group="3" name="procedural__2282de08_59fb_44d1_8925_ab8a7585695b__6_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.3 0.6 0.3" contype="1" conaffinity="1" friction="0.6 0.8 0.01" />
+      </body>
+    </body>
+    <body name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__0" pos="-4.689838 -7.647046 0.7" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__0_material" />
+      <geom group="3" name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      <body name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__1" pos="0.9000000000000004 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__1_material" />
+        <geom group="3" name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__2" pos="1.8000000000000003 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__2_material" />
+        <geom group="3" name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__3" pos="0.9000000000000004 0.0 -0.5249999999999999" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__3_material" />
+        <geom group="3" name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__4" pos="0.9000000000000004 0.0 -0.17499999999999993" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__4_material" />
+        <geom group="3" name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__5" pos="0.9000000000000004 0.0 0.17500000000000004" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__5_material" />
+        <geom group="3" name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__6" pos="0.9000000000000004 0.0 0.5250000000000001" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__6_material" />
+        <geom group="3" name="procedural__98107fb5_50c8_4ca7_a41f_4e42abdaed57__6_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+    </body>
+    <body name="procedural__6e0c8cdd_470a_45ee_9c26_0411008fe8f1__0" pos="-2.5879520000000005 -10.617199 0.325" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="1.5 0.8 0.325" material="procedural__6e0c8cdd_470a_45ee_9c26_0411008fe8f1__0_material" />
+      <geom group="3" name="procedural__6e0c8cdd_470a_45ee_9c26_0411008fe8f1__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="1.5 0.8 0.325" contype="1" conaffinity="1" friction="0.4 0.55 0.01" />
+    </body>
+    <body name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__0" pos="-2.630358 -7.647046 0.652626" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__0_material" />
+      <geom group="3" name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      <body name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__1" pos="0.9000000000000001 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__1_material" />
+        <geom group="3" name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__2" pos="1.8000000000000003 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__2_material" />
+        <geom group="3" name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__3" pos="0.9000000000000001 0.0 -0.525" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__3_material" />
+        <geom group="3" name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__4" pos="0.9000000000000001 0.0 -0.17500000000000004" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__4_material" />
+        <geom group="3" name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__5" pos="0.9000000000000001 0.0 0.17499999999999993" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__5_material" />
+        <geom group="3" name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__6" pos="0.9000000000000001 0.0 0.525" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__6_material" />
+        <geom group="3" name="procedural__083b2037_e1b7_4e83_abed_4e9d8b3b8b95__6_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+    </body>
+    <body name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__0" pos="-2.430358 -3.2728 0.664979" quat="1.0 0.0 0.0 0.0">
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__0_material" />
+      <geom group="3" name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      <body name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__1" pos="0.8999999999999999 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__1_material" />
+        <geom group="3" name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__1_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__2" pos="1.8 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.02 0.175 0.7" material="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__2_material" />
+        <geom group="3" name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__2_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.02 0.175 0.7" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__3" pos="0.8999999999999999 0.0 -0.525" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__3_material" />
+        <geom group="3" name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__3_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__4" pos="0.8999999999999999 0.0 -0.175" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__4_material" />
+        <geom group="3" name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__4_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__5" pos="0.8999999999999999 0.0 0.17500000000000004" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__5_material" />
+        <geom group="3" name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__5_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+      <body name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__6" pos="0.8999999999999999 0.0 0.5249999999999999" quat="1.0 0.0 0.0 0.0">
+        <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="box" size="0.9 0.175 0.02" material="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__6_material" />
+        <geom group="3" name="procedural__63e44c43_f022_4d70_9ef4_e7ce9d6e9470__6_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="box" size="0.9 0.175 0.02" contype="1" conaffinity="1" friction="0.35 0.5 0.01" />
+      </body>
+    </body>
+    <body name="cyberwave_ground_plane" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+      <inertial mass="0.001" pos="0 0 0" diaginertia="1e-07 1e-07 1e-07" />
+      <geom group="2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="visual" contype="0" conaffinity="0" type="plane" size="0.0 0.0 0.5" material="cyberwave_ground_plane_material" />
+      <geom group="3" name="cyberwave_ground_plane_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" class="collision" type="plane" size="0.0 0.0 0.5" contype="1" conaffinity="1" />
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="81f1baa419c143b3ad7b1d8f99d2e435__left_hip_pitch_link" body2="81f1baa419c143b3ad7b1d8f99d2e435__left_hip_yaw_link" />
+    <exclude body1="81f1baa419c143b3ad7b1d8f99d2e435__left_hip_pitch_link" body2="81f1baa419c143b3ad7b1d8f99d2e435__right_hip_pitch_link" />
+    <exclude body1="81f1baa419c143b3ad7b1d8f99d2e435__right_hip_pitch_link" body2="81f1baa419c143b3ad7b1d8f99d2e435__right_hip_yaw_link" />
+    <exclude body1="87d483bccc3942ad862bd6cc62afbe16__body" body2="87d483bccc3942ad862bd6cc62afbe16__front_left_upper_leg" />
+    <exclude body1="87d483bccc3942ad862bd6cc62afbe16__body" body2="87d483bccc3942ad862bd6cc62afbe16__front_right_upper_leg" />
+    <exclude body1="87d483bccc3942ad862bd6cc62afbe16__body" body2="87d483bccc3942ad862bd6cc62afbe16__rear_left_upper_leg" />
+    <exclude body1="87d483bccc3942ad862bd6cc62afbe16__body" body2="87d483bccc3942ad862bd6cc62afbe16__rear_right_upper_leg" />
+    <exclude body1="ddc21ebc078749edb4b6ed59940e181a__fr3_link0" body2="ddc21ebc078749edb4b6ed59940e181a__fr3_link1" />
+  </contact>
+  <equality>
+    <joint joint1="ddc21ebc078749edb4b6ed59940e181a__fr3_finger_joint2" joint2="ddc21ebc078749edb4b6ed59940e181a__fr3_finger_joint1" polycoef="0.0 1.0 0 0 0" />
+  </equality>
+  <actuator>
+    <position name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint1_position" joint="ddc21ebc078749edb4b6ed59940e181a__fr3_joint1" ctrlrange="-2.9007 2.9007" forcerange="-87.0 87.0" kp="200.0" kv="20.0" />
+    <position name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint2_position" joint="ddc21ebc078749edb4b6ed59940e181a__fr3_joint2" ctrlrange="-1.8361 1.8361" forcerange="-87.0 87.0" kp="200.0" kv="20.0" />
+    <position name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint3_position" joint="ddc21ebc078749edb4b6ed59940e181a__fr3_joint3" ctrlrange="-2.9007 2.9007" forcerange="-87.0 87.0" kp="200.0" kv="20.0" />
+    <position name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint4_position" joint="ddc21ebc078749edb4b6ed59940e181a__fr3_joint4" ctrlrange="-3.077 -0.1169" forcerange="-87.0 87.0" kp="200.0" kv="20.0" />
+    <position name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint5_position" joint="ddc21ebc078749edb4b6ed59940e181a__fr3_joint5" ctrlrange="-2.8763 2.8763" forcerange="-12.0 12.0" kp="200.0" kv="20.0" />
+    <position name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint6_position" joint="ddc21ebc078749edb4b6ed59940e181a__fr3_joint6" ctrlrange="0.4398 4.6216" forcerange="-12.0 12.0" kp="200.0" kv="20.0" />
+    <position name="ddc21ebc078749edb4b6ed59940e181a__fr3_joint7_position" joint="ddc21ebc078749edb4b6ed59940e181a__fr3_joint7" ctrlrange="-3.0508 3.0508" forcerange="-12.0 12.0" kp="200.0" kv="20.0" />
+    <position name="ddc21ebc078749edb4b6ed59940e181a__fr3_finger_joint1_position" joint="ddc21ebc078749edb4b6ed59940e181a__fr3_finger_joint1" ctrlrange="0.0 0.04" forcerange="-100.0 100.0" kp="200.0" kv="20.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__front_left_hip_x_position" joint="87d483bccc3942ad862bd6cc62afbe16__front_left_hip_x" ctrlrange="-0.7853981633974483 0.7853981633974483" forcerange="-45.0 45.0" kp="100.0" kv="3.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__front_left_hip_y_position" joint="87d483bccc3942ad862bd6cc62afbe16__front_left_hip_y" ctrlrange="-0.8988445647770796 2.2951079663725436" forcerange="-45.0 45.0" kp="100.0" kv="3.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__front_left_knee_position" joint="87d483bccc3942ad862bd6cc62afbe16__front_left_knee" ctrlrange="-2.7929 -0.254801" forcerange="-115.0 115.0" kp="160.0" kv="5.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__front_right_hip_x_position" joint="87d483bccc3942ad862bd6cc62afbe16__front_right_hip_x" ctrlrange="-0.7853981633974483 0.7853981633974483" forcerange="-45.0 45.0" kp="100.0" kv="3.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__front_right_hip_y_position" joint="87d483bccc3942ad862bd6cc62afbe16__front_right_hip_y" ctrlrange="-0.8988445647770796 2.2951079663725436" forcerange="-45.0 45.0" kp="100.0" kv="3.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__front_right_knee_position" joint="87d483bccc3942ad862bd6cc62afbe16__front_right_knee" ctrlrange="-2.7929 -0.247563" forcerange="-115.0 115.0" kp="160.0" kv="5.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__rear_left_hip_x_position" joint="87d483bccc3942ad862bd6cc62afbe16__rear_left_hip_x" ctrlrange="-0.7853981633974483 0.7853981633974483" forcerange="-45.0 45.0" kp="100.0" kv="3.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__rear_left_hip_y_position" joint="87d483bccc3942ad862bd6cc62afbe16__rear_left_hip_y" ctrlrange="-0.8988445647770796 2.2951079663725436" forcerange="-45.0 45.0" kp="100.0" kv="3.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__rear_left_knee_position" joint="87d483bccc3942ad862bd6cc62afbe16__rear_left_knee" ctrlrange="-2.7929 -0.267153" forcerange="-115.0 115.0" kp="160.0" kv="5.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__rear_right_hip_x_position" joint="87d483bccc3942ad862bd6cc62afbe16__rear_right_hip_x" ctrlrange="-0.7853981633974483 0.7853981633974483" forcerange="-45.0 45.0" kp="100.0" kv="3.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__rear_right_hip_y_position" joint="87d483bccc3942ad862bd6cc62afbe16__rear_right_hip_y" ctrlrange="-0.8988445647770796 2.2951079663725436" forcerange="-45.0 45.0" kp="100.0" kv="3.0" />
+    <position name="87d483bccc3942ad862bd6cc62afbe16__rear_right_knee_position" joint="87d483bccc3942ad862bd6cc62afbe16__rear_right_knee" ctrlrange="-2.7929 -0.257725" forcerange="-115.0 115.0" kp="160.0" kv="5.0" />
+  </actuator>
+  <sensor />
+</mujoco>
