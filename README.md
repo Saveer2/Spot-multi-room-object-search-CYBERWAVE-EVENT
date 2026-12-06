@@ -1,6 +1,6 @@
 # MuJoCo Spot Multi-Room Patrol
 
-![Simulation Preview](images/img1.jpg)
+![Simulation Preview](images/img1.png)
 
 A MuJoCo simulation built in Cyberwave where a Boston Dynamics Spot quadruped patrols a 5-room indoor facility and inspects colored target cubes across rooms.
 
